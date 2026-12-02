@@ -91,8 +91,8 @@ button{
 	}
 
 #accomplishments{
-	background-color: #b68cea;
-	float: right;
+	
+	float: middle;
 }
 footer>img{
 	float:inline-end;
@@ -112,5 +112,4 @@ footer>img{
 	}
 
 		input, textarea { width: 95%}
-}
 }
