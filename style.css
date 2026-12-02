@@ -89,7 +89,7 @@ button{
 	border-color: #37703f;
 	border-width: 2px;
 	}
-#EBDBFF
+
 #accomplishments{
 	background-color: #b68cea;
 	float: right;
@@ -97,17 +97,20 @@ button{
 footer>img{
 	float:inline-end;
 }
+
 @media (max-width: 480px) {
 		h1 {font-size:1.5em;}
 		 #navbar {
 		  display: flex;
 		  flex-direction: column;
 		  gap: 10px;
+		}
 	
 		body { 
 			padding: 10px; 
-			font-size:2em;
+			font-size:100%;
 	}
 
 		input, textarea { width: 95%}
+}
 }
