@@ -11,11 +11,15 @@ body {
 	font-family: raleway;
 	margin: 4px;
 	}
+	
 #navbar a{
 	background-color:#37703f61;
 	border-color:antiquewhite;
 	border-style:double
 }
+
+
+
 
 li{
 	text-decoration: none;
@@ -73,7 +77,8 @@ hr {
 
  #contact{
  	text-align: left;
-	}
+	}	
+
 
 footer>img {
 	text-align: left;
@@ -91,4 +96,18 @@ button{
 }
 footer>img{
 	float:inline-end;
+}
+@media (max-width: 480px) {
+		h1 {font-size:1.5em;}
+		 #navbar {
+		  display: flex;
+		  flex-direction: column;
+		  gap: 10px;
+	
+		body { 
+			padding: 10px; 
+			font-size:2em;
+	}
+
+		input, textarea { width: 95%}
 }
